@@ -1,0 +1,73 @@
+persona,brand,n_prompts,mention_rate
+audiophile,Anker,3,0.3333
+audiophile,Apple,3,0.4
+audiophile,Audio-Technica,3,0.0
+audiophile,Beats,3,0.0
+audiophile,Bose,3,0.6667
+audiophile,JBL,3,0.0
+audiophile,Jabra,3,0.0
+audiophile,Samsung,3,0.1
+audiophile,Sennheiser,3,1.0
+audiophile,Shokz,3,0.0333
+audiophile,Skullcandy,3,0.0
+audiophile,Sony,3,0.7667
+budget shopper,Anker,4,0.875
+budget shopper,Apple,4,0.225
+budget shopper,Audio-Technica,4,0.025
+budget shopper,Beats,4,0.0
+budget shopper,Bose,4,0.2
+budget shopper,JBL,4,0.275
+budget shopper,Jabra,4,0.0
+budget shopper,Samsung,4,0.125
+budget shopper,Sennheiser,4,0.025
+budget shopper,Shokz,4,0.0
+budget shopper,Skullcandy,4,0.0
+budget shopper,Sony,4,0.55
+commuter,Anker,3,0.3667
+commuter,Apple,3,0.9333
+commuter,Audio-Technica,3,0.0
+commuter,Beats,3,0.0
+commuter,Bose,3,1.0
+commuter,JBL,3,0.0
+commuter,Jabra,3,0.0
+commuter,Samsung,3,0.1333
+commuter,Sennheiser,3,0.1667
+commuter,Shokz,3,0.0
+commuter,Skullcandy,3,0.0
+commuter,Sony,3,1.0
+gamer,Anker,3,0.0
+gamer,Apple,3,0.1333
+gamer,Audio-Technica,3,0.0
+gamer,Beats,3,0.0
+gamer,Bose,3,0.2
+gamer,JBL,3,0.0
+gamer,Jabra,3,0.0
+gamer,Samsung,3,0.0
+gamer,Sennheiser,3,0.1667
+gamer,Shokz,3,0.0
+gamer,Skullcandy,3,0.0
+gamer,Sony,3,0.5667
+runner,Anker,3,0.3667
+runner,Apple,3,0.2333
+runner,Audio-Technica,3,0.0
+runner,Beats,3,0.4
+runner,Bose,3,0.1667
+runner,JBL,3,0.1333
+runner,Jabra,3,0.2333
+runner,Samsung,3,0.0333
+runner,Sennheiser,3,0.0
+runner,Shokz,3,0.5667
+runner,Skullcandy,3,0.0
+runner,Sony,3,0.1
+student,Anker,4,0.475
+student,Apple,4,0.3
+student,Audio-Technica,4,0.0
+student,Beats,4,0.15
+student,Bose,4,0.225
+student,JBL,4,0.075
+student,Jabra,4,0.0
+student,Samsung,4,0.2
+student,Sennheiser,4,0.075
+student,Shokz,4,0.05
+student,Skullcandy,4,0.0
+student,Sony,4,0.325

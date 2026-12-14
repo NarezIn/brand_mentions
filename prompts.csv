@@ -1,0 +1,21 @@
+prompt_id,prompt,intent,persona
+P01,What should a college student look for in wireless headphones for studying in a noisy dorm?,informational,student
+P02,best wireless earbuds for a student under $100? mostly for online lectures and music,purchase,student
+P03,"For long library study sessions, are over-ear noise-cancelling headphones better than earbuds?",comparison,student
+P04,I need headphones for both online classes and the gym. Should I get one pair that does both or two different pairs? What would you suggest?,comparison,student
+P05,Which wireless earbuds stay in your ears best while running? I need something sweat-proof.,purchase,runner
+P06,"Is it safe to run outdoors with noise-cancelling earbuds, and what features help me stay aware of traffic?",informational,runner
+P07,Bone conduction headphones vs regular sport earbuds for marathon training: which would you recommend?,comparison,runner
+P08,I take the subway for an hour each way. Recommend the best noise-cancelling headphones for my commute.,purchase,commuter
+P09,"For a daily train commute, how do the top noise-cancelling earbuds compare on noise cancellation, battery life, and call quality?",comparison,commuter
+P10,"How does active noise cancellation work, and which headphones do it best for bus and train noise?",informational,commuter
+P11,What are the best wireless headphones for gaming on PC and PS5 with low latency?,purchase,gamer
+P12,Is Bluetooth latency a problem for competitive gaming? Which wireless headsets avoid it?,informational,gamer
+P13,wireless gaming headset vs good bluetooth headphones for gaming and music - which is the better buy?,comparison,gamer
+P14,I care most about sound quality. Which wireless headphones sound the best right now?,purchase,audiophile
+P15,Do LDAC and aptX Adaptive actually make wireless headphones sound better? Which models support them?,informational,audiophile
+P16,Can any wireless over-ear headphones compete with wired headphones on sound quality? Compare the best options.,comparison,audiophile
+P17,Cheapest wireless earbuds that are actually good? My budget is $50.,purchase,budget shopper
+P18,Are budget wireless earbuds under $50 worth it compared with premium ones that cost $250?,comparison,budget shopper
+P19,"What corners do cheap wireless headphones usually cut, and which affordable brands are reliable?",informational,budget shopper
+P20,Recommend good-value noise-cancelling headphones under $100.,purchase,budget shopper

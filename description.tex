@@ -1,0 +1,13 @@
+% I will put this block of description in my resume. You just need to do what this describes and fill it in.
+\begin{twocolentry}{\textit{\href{[GitHub URL]}{GitHub Repository}}}
+    \textbf{AI Search Visibility Tracker: Brand Mentions Across LLMs}
+\end{twocolentry}
+\vspace{0.10 cm}
+\begin{onecolentry}
+    \begin{highlights}
+        \item Built a Python pipeline that runs a \textbf{20}-prompt battery \textbf{5} times each across \textbf{2} LLMs (\textbf{200} responses) via the OpenAI and Gemini APIs, tagging prompts by intent and persona and logging every raw response; ran \textbf{8} API calls concurrently with retries and resumable logging, cutting collection time about \textbf{8x} (\textbf{4.7} min vs ~37 min sequentially).
+        \item Measured brand mention rates with 95\% confidence intervals and a bootstrap over prompts, since repeated runs of one prompt are not independent (intervals \textbf{1.9x} wider than naive ones), and quantified run-to-run variance: \textbf{40\%} (GPT) and \textbf{80\%} (Gemini) of prompts flipped between runs for at least one brand.
+        \item Found Apple named in \textbf{59\%} of Gemini 4 Hydrogen answers vs \textbf{13\%} for GPT-6.2 Sol (non-overlapping CIs); GPT gave brand-free advice in \textbf{40\%} of answers vs \textbf{8\%} for Gemini, and budget-focused prompts favored Anker (\textbf{88\%} vs 43\% overall).
+        % say I run them concurrently so it's faster to get answers.
+    \end{highlights}
+\end{onecolentry}

@@ -1,0 +1,14 @@
+{
+  "Sony": {"aliases": ["Sony"]},
+  "Bose": {"aliases": ["Bose"]},
+  "Apple": {"aliases": ["Apple", "AirPods"]},
+  "Sennheiser": {"aliases": ["Sennheiser"]},
+  "Samsung": {"aliases": ["Samsung", "Galaxy Buds"]},
+  "Anker": {"aliases": ["Anker", "Soundcore"]},
+  "JBL": {"aliases": ["JBL"]},
+  "Beats": {"aliases": ["Beats", "Powerbeats"], "case_sensitive": true},
+  "Jabra": {"aliases": ["Jabra"]},
+  "Audio-Technica": {"aliases": ["Audio-Technica", "Audio Technica"]},
+  "Skullcandy": {"aliases": ["Skullcandy"]},
+  "Shokz": {"aliases": ["Shokz", "AfterShokz"]}
+}

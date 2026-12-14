@@ -1,0 +1,19 @@
+# Virtual environment
+.venv/
+
+# Secrets: real API keys live here and must never be committed
+.env
+
+# Python caches
+__pycache__/
+.pytest_cache/
+
+# Personal interview notes (not part of the project)
+interview_prep.md
+
+# Console log of a collection run
+data/run_log.txt
+
+# Dry-run output (real-run data in data/responses.jsonl is kept on purpose)
+data/responses_dry_run.jsonl
+results_dry_run/
